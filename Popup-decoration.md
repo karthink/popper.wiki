@@ -1,6 +1,6 @@
 If you use =popper-echo= and want a prettier echo-area display when you toggle or cycle through popups:
 
-![2023-02-06-150737_922x50_scrot](https://user-images.githubusercontent.com/8607532/217108484-f01299af-a16d-4a2b-8e5d-118b97b4057f.png)
+https://user-images.githubusercontent.com/8607532/217108484-f01299af-a16d-4a2b-8e5d-118b97b4057f.png
 
 #+begin_src emacs-lisp
   (defvar popper-echo--propertized-names nil
