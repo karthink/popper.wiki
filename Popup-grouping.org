@@ -2,6 +2,8 @@
 
 If you use tabspaces, or try to organize workspaces or projects by tab, you might find this useful.
 
+Note that this requires that your tab names be stable, i.e. not change when you select a different window.
+
 #+begin_src emacs-lisp
 (setq popper-group-function
         (lambda ()
