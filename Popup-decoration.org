@@ -1,3 +1,5 @@
+** Better popper-echo display
+
 If you use =popper-echo= and want a prettier echo-area display when you toggle or cycle through popups:
 
 [[https://user-images.githubusercontent.com/8607532/217108484-f01299af-a16d-4a2b-8e5d-118b97b4057f.png]]
