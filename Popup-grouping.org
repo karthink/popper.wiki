@@ -1,0 +1,11 @@
+** Group by Tab name
+
+If you use tabspaces, or try to organize workspaces or projects by tab, you might find this useful.
+
+#+begin_src emacs-lisp
+(setq popper-group-function
+        (lambda ()
+          (let ((tabs (funcall tab-bar-tabs-function)))
+            (alist-get 'name (nth (tab-bar--current-tab-index tabs)
+                                  tabs)))))
+#+end_src
